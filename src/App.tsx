@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import Button from "./components/button"
+import Heading from './components/heading'
 export default function App() {
   const [count, setCount] = useState(0);
 
@@ -12,6 +13,7 @@ export default function App() {
         Click me!
       </button>
       <Button/>
+      <Heading/>
     </div>
   );
 }
