@@ -1,6 +1,6 @@
 
 import { useState } from 'react';
-
+import Button from "./components/button"
 export default function App() {
   const [count, setCount] = useState(0);
 
@@ -11,6 +11,7 @@ export default function App() {
       <button onClick={() => setCount(count + 1)}>
         Click me!
       </button>
+      <Button/>
     </div>
   );
 }
