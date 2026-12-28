@@ -10,7 +10,7 @@ export default function App() {
       <h1>Hello React + TypeScript!</h1>
       <p>You clicked {count} times</p>
       <button onClick={() => setCount(count + 1)}>
-        Click me!
+        Click me!!
       </button>
       <Button/>
       <Heading/>
